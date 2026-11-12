@@ -58,6 +58,7 @@ QA Engineer & SDET with **5+ years** building test automation in **FDA-regulated
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**playwright-pytest-framework**](https://github.com/MichaelYnoa/playwright-pytest-framework) | UI + API test automation framework: Page Object Model, parallel cross-browser runs in CI and a [live Allure report](https://michaelynoa.github.io/playwright-pytest-framework/) published on every run | Python · Playwright · Pytest · Allure · GitHub Actions |
 | [**ml-salary-predictor**](https://github.com/MichaelYnoa/ml-salary-predictor) | End-to-end MLOps pipeline: automated build → test → deploy loop with health probes and observability | FastAPI · Docker · GitHub Actions · Terraform (AWS) · Kubernetes · Prometheus/Grafana |
 | [**Insurance_chatbot**](https://github.com/MichaelYnoa/Insurance_chatbot) | RAG insurance assistant with hybrid search, refactored from a 1,400-line monolith into 15+ modules | Python · Flask · ChromaDB · Gemini 2.0 · Docker Compose |
 | [**bash-toolbox**](https://github.com/MichaelYnoa/bash-toolbox) | DevOps scripts for log analysis, health checks, backup rotation and deploys | Bash · Linux |
